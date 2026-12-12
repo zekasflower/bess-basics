@@ -1,5 +1,7 @@
 # Bess Basics Roadmap
 
-A fully roadmap of computer science basics stuff in Arabic
+A full roadmap of computer science basics in Arabic, made from [Abdelaziz El-bessa](https://x.com/MrXroboT)'s yearly Twitter thread for anyone starting out in programming.
 
-Coded and Designed by Me :)
+Live at [bess-basics.vercel.app](https://bess-basics.vercel.app)
+
+Coded and designed by me :)
